@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "oUJ4rqekZVk=",
+  "success": true,
+  "projectFilePath": "/Users/nicolasmendez/Desktop/MyFinance/Api/Api.csproj",
+  "expectedPackageFiles": [
+    "/Users/nicolasmendez/.nuget/packages/microsoft.aspnetcore.openapi/10.0.0/microsoft.aspnetcore.openapi.10.0.0.nupkg.sha512",
+    "/Users/nicolasmendez/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
